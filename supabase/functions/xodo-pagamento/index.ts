@@ -353,3 +353,5 @@ Deno.serve(async (req) => {
 
   return json(req, { erro: "Ação inválida." }, 400);
 });
+
+// Deploy 2026-12-26: Pix automatico Mercado Pago.
