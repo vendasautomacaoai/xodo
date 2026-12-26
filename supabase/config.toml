@@ -1,0 +1,4 @@
+project_id = "yhhupiakvrqldxqbjmca"
+
+[functions.xodo-pagamento]
+verify_jwt = false
